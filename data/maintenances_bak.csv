@@ -1,0 +1,55 @@
+maintenance_id,car_id,maintenance_type,maintenance_date,description,cost,next_maintenance_date,odometer_at_maintenance,maintenance_status,workshop_location,,,,,,MAINTENANCE_TYPE,DESCRIPTION,COST
+MT_1_500,1,Battery Check,25/1/2025,"Battery health assessment, terminal cleaning",350000,26/4/2025,28445,Completed,JAKARTA,,,,,,AC Service,AC system recharge and component check,480000
+MT_1_501,1,Battery Check,26/4/2025,"Battery health assessment, terminal cleaning",350000,26/7/2025,40069,Completed,JAKARTA,,,,,,Battery Check,"Battery health assessment, terminal cleaning",350000
+MT_1_502,1,Battery Service,26/7/2025,Full battery replacement due to degradation,420000,25/10/2025,67702,Completed,JAKARTA,,,,,,Battery Replacement,Full battery replacement due to degradation,2500000
+MT_1_503,1,Battery Replacement,25/10/2025,Full battery replacement due to degradation,2500000,12/12/2025,51788,Scheduled,JAKARTA,,,,,,Battery Service,Battery load test and charging system check,420000
+MT_2_500,2,Routine Service_2,4/1/2025,"Oil change, filter replacement, brake inspection",750000,26/5/2025,90567,Completed,JAKARTA,,,,,,Brake Inspection,Brake system inspection and adjustment,450000
+MT_2_501,2,Transmission Service,26/5/2025,"Transmission fluid change, system check",950000,15/10/2025,63268,Completed,JAKARTA,,,,,,Brake Service,"Brake pad replacement, rotor resurfacing",850000
+MT_2_502,2,Electrical System,15/10/2025,"Wiring harness inspection, sensor calibration",680000,10/12/2025,94266,Scheduled,JAKARTA,,,,,,Cooling System,"Coolant flush, radiator inspection",720000
+MT_2_503,2,AC Service,21/10/2025,AC system recharge and component check,480000,23/12/2025,32854,Scheduled,JAKARTA,,,,,,Electrical Check,Electrical system diagnostic and repair,550000
+MT_3_500,3,AC Service,13/1/2025,AC system recharge and component check,480000,13/4/2025,60724,Completed,JAKARTA,,,,,,Electrical System,"Wiring harness inspection, sensor calibration",680000
+MT_3_501,3,Transmission Check,13/4/2025,Transmission diagnostic and software update,580000,12/7/2025,38823,Completed,JAKARTA,,,,,,Engine Service,"Major engine service, spark plug replacement",1200000
+MT_3_502,3,Major Service,12/7/2025,"High mileage service, transmission fluid",1800000,10/10/2025,79581,Completed,JAKARTA,,,,,,Fuel System,"Fuel filter replacement, injector cleaning",820000
+MT_4_500,4,Routine Service_1,19/1/2025,"Oil change, tire rotation, fluid check",700000,13/4/2025,63743,Completed,JAKARTA,,,,,,Intercity Service,Post-intercity trip inspection and service,950000
+MT_4_501,4,Tire Replacement,13/4/2025,All-season tire replacement (4 units),3200000,6/7/2025,36176,Completed,JAKARTA,,,,,,Major Service,"High mileage service, transmission fluid",1800000
+MT_4_502,4,Routine Service_3,6/7/2025,"Oil change, filter replacement, inspection",650000,28/9/2025,98276,Completed,JAKARTA,,,,,,Routine Service_1,"Oil change, tire rotation, fluid check",700000
+MT_4_503,4,Routine Service_3,28/9/2025,"Oil change, filter replacement, inspection",650000,23/12/2025,54202,Scheduled,JAKARTA,,,,,,Routine Service_2,"Oil change, filter replacement, brake inspection",750000
+MT_5_500,5,Cooling System,20/1/2025,"Coolant flush, radiator inspection",720000,12/6/2025,28665,Completed,JAKARTA,,,,,,Routine Service_3,"Oil change, filter replacement, inspection",650000
+MT_5_501,5,Transmission Service,12/6/2025,"Transmission fluid change, system check",950000,2/12/2025,60613,Scheduled,JAKARTA,,,,,,Suspension Check,Suspension system inspection and alignment,600000
+MT_5_502,5,Major Service,20/10/2025,"High mileage service, transmission fluid",1800000,19/11/2025,27110,Scheduled,JAKARTA,,,,,,Tire Replacement,All-season tire replacement (4 units),3200000
+MT_5_503,5,Tire Replacement,21/10/2025,All-season tire replacement (4 units),3200000,23/12/2025,23219,Scheduled,JAKARTA,,,,,,Transmission Check,Transmission diagnostic and software update,580000
+MT_6_500,6,Cooling System,30/1/2025,"Coolant flush, radiator inspection",720000,8/6/2025,80752,Completed,JAKARTA,,,,,,Transmission Service,"Transmission fluid change, system check",950000
+MT_6_501,6,Routine Service_1,8/6/2025,"Oil change, tire rotation, fluid check",700000,15/10/2025,47797,Completed,JAKARTA,,,,,,,,
+MT_6_502,6,Intercity Service,15/10/2025,Post-intercity trip inspection and service,950000,20/12/2025,84297,Scheduled,JAKARTA,,,,,,,,
+MT_6_503,6,Routine Service_1,22/10/2025,"Oil change, tire rotation, fluid check",700000,10/12/2025,71981,Scheduled,JAKARTA,,,,,,,,
+MT_7_500,7,Routine Service_1,24/1/2025,"Oil change, tire rotation, fluid check",700000,2/5/2025,57646,Completed,JAKARTA,,,,,,,,
+MT_7_501,7,Engine Service,2/5/2025,"Major engine service, spark plug replacement",1200000,8/8/2025,21724,Completed,JAKARTA,,,,,,,,
+MT_7_502,7,Brake Service,8/8/2025,"Brake pad replacement, rotor resurfacing",850000,21/12/2025,61099,Scheduled,JAKARTA,,,,,,,,
+MT_7_503,7,Major Service,21/10/2025,"High mileage service, transmission fluid",1800000,30/11/2025,39882,Scheduled,JAKARTA,,,,,,,,
+MT_8_500,8,Electrical Check,17/1/2025,Electrical system diagnostic and repair,550000,7/4/2025,66743,Completed,JAKARTA,,,,,,,,
+MT_8_501,8,Fuel System,7/4/2025,"Fuel filter replacement, injector cleaning",820000,26/6/2025,62417,Completed,JAKARTA,,,,,,,,
+MT_8_502,8,Electrical System,26/6/2025,"Wiring harness inspection, sensor calibration",680000,14/9/2025,21663,Completed,JAKARTA,,,,,,,,
+MT_8_503,8,Electrical Check,14/9/2025,Electrical system diagnostic and repair,550000,8/12/2025,78732,Scheduled,JAKARTA,,,,,,,,
+MT_9_500,9,Electrical Check,31/1/2025,Electrical system diagnostic and repair,550000,13/4/2025,83199,Completed,JAKARTA,,,,,,,,
+MT_9_501,9,Transmission Service,13/4/2025,"Transmission fluid change, system check",950000,24/6/2025,45208,Completed,JAKARTA,,,,,,,,
+MT_9_502,9,Brake Service,24/6/2025,"Brake pad replacement, rotor resurfacing",850000,4/9/2025,61830,Completed,JAKARTA,,,,,,,,
+MT_9_503,9,Transmission Check,4/9/2025,Transmission diagnostic and software update,580000,23/11/2025,31535,Scheduled,JAKARTA,,,,,,,,
+MT_10_500,10,Electrical Check,8/1/2025,Electrical system diagnostic and repair,550000,13/4/2025,68009,Completed,JAKARTA,,,,,,,,
+MT_10_501,10,Routine Service_3,13/4/2025,"Oil change, filter replacement, inspection",650000,17/7/2025,48450,Completed,JAKARTA,,,,,,,,
+MT_10_502,10,Transmission Check,17/7/2025,Transmission diagnostic and software update,580000,20/10/2025,51349,Completed,JAKARTA,,,,,,,,
+MT_10_503,10,Cooling System,20/10/2025,"Coolant flush, radiator inspection",720000,9/12/2025,97469,Scheduled,JAKARTA,,,,,,,,
+MT_11_500,11,Intercity Service,10/1/2025,Post-intercity trip inspection and service,950000,24/4/2025,31062,Completed,JAKARTA,,,,,,,,
+MT_11_501,11,Cooling System,24/4/2025,"Coolant flush, radiator inspection",720000,6/8/2025,61194,Completed,JAKARTA,,,,,,,,
+MT_11_502,11,Engine Service,6/8/2025,"Major engine service, spark plug replacement",1200000,12/11/2025,80177,Scheduled,JAKARTA,,,,,,,,
+MT_12_500,12,Engine Service,2/1/2025,"Major engine service, spark plug replacement",1200000,12/6/2025,76578,Completed,JAKARTA,,,,,,,,
+MT_12_501,12,Fuel System,12/6/2025,"Fuel filter replacement, injector cleaning",820000,18/11/2025,81962,Scheduled,JAKARTA,,,,,,,,
+MT_12_502,12,Routine Service_1,13/10/2025,"Oil change, tire rotation, fluid check",700000,19/11/2025,37614,Scheduled,JAKARTA,,,,,,,,
+MT_13_500,13,Suspension Check,21/1/2025,Suspension system inspection and alignment,600000,10/6/2025,62976,Completed,JAKARTA,,,,,,,,
+MT_13_501,13,Transmission Service,10/6/2025,"Transmission fluid change, system check",950000,28/10/2025,76758,In Progress,JAKARTA,,,,,,,,
+MT_13_502,13,Suspension Check,28/10/2025,Suspension system inspection and alignment,600000,19/11/2025,29219,Scheduled,JAKARTA,,,,,,,,
+MT_14_500,14,Routine Service_2,17/1/2025,"Oil change, filter replacement, brake inspection",750000,29/5/2025,97071,Completed,JAKARTA,,,,,,,,
+MT_14_501,14,Routine Service_3,29/5/2025,"Oil change, filter replacement, inspection",650000,8/10/2025,83390,Completed,JAKARTA,,,,,,,,
+MT_14_502,14,Engine Service,8/10/2025,"Major engine service, spark plug replacement",1200000,22/12/2025,50646,Scheduled,JAKARTA,,,,,,,,
+MT_15_500,15,Brake Service,21/1/2025,"Brake pad replacement, rotor resurfacing",850000,24/6/2025,40650,Completed,JAKARTA,,,,,,,,
+MT_15_501,15,Tire Replacement,24/6/2025,All-season tire replacement (4 units),3200000,12/12/2025,68532,Scheduled,JAKARTA,,,,,,,,
+MT_15_502,15,Fuel System,16/10/2025,"Fuel filter replacement, injector cleaning",820000,4/12/2025,62162,Scheduled,JAKARTA,,,,,,,,
